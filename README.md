@@ -3,7 +3,17 @@
 **WCCI-26-DL(NL)-01 • Research implementation and pilot**  
 This package follows the two-branch sketch. The teacher is a BERT classifier. One branch calls it directly with Integrated Gradients (IG) and exact phrase-level Shapley attribution. The other trains LightGBM to imitate its scores, then explains that student with native TreeSHAP. No LIME is needed.
 
-Start with [PILOT.md](PILOT.md) for the evidence and [EXPERIMENT.md](EXPERIMENT.md) for the larger study. The included results are preliminary. The downloadable package contains source code, edit instructions, fitted LightGBM student, and numerical outputs. It omits raw corpora and BERT weights. All paths below are relative to the extracted project directory.
+Start with [PILOT.md](PILOT.md) for the evidence and [EXPERIMENT.md](EXPERIMENT.md) for the larger study. The included results are preliminary. All paths below are relative to the project directory.
+
+## QQP and PAWS-Wiki datasets
+
+The [data folder](data/README.md) contains the PAWS-Wiki labeled splits and direct downloads for GLUE Quora Question Pairs (QQP). From the project root, run the following command to download QQP and verify all six Parquet files without downloading BERT.
+
+```bash
+python data/download.py
+```
+
+For [Step 2](STEP2.md) alone, use `python data/download.py --validation-only`. The GLUE QQP test labels are hidden. Use QQP validation for labeled development and keep PAWS test separate for final evaluation.
 
 ## Inspect the completed pilot in one command
 

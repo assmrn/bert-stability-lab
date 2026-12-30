@@ -1,5 +1,14 @@
-# Reproducible downloads and training outputs
-/data/
+# Keep QQP text, models and other local downloads out of commits.
+/data/*
+!/data/README.md
+!/data/download.py
+!/data/manifest.json
+!/data/PAWS-LICENSE.txt
+!/data/paws_train.parquet
+!/data/paws_validation.parquet
+!/data/paws_test.parquet
+
+# Training outputs
 /runs/
 /results/*
 !/results/pilot_final/
