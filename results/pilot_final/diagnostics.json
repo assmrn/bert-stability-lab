@@ -1,0 +1,234 @@
+{
+  "paws_lexical": {
+    "flip_rate": {
+      "sources": 5,
+      "mean": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "score_change": {
+      "sources": 5,
+      "mean": 0.012798315286636353,
+      "interval": [
+        0.010328161716461181,
+        0.01521886304020881
+      ]
+    },
+    "ig_overlap": {
+      "sources": 5,
+      "mean": 0.9864949615243157,
+      "interval": [
+        0.9825302885079644,
+        0.9896548441860864
+      ]
+    },
+    "ig_alignment_gain": {
+      "sources": 5,
+      "mean": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "shap_overlap": {
+      "sources": 5,
+      "mean": 0.9800236850347226,
+      "interval": [
+        0.9748455897183727,
+        0.9859607798301919
+      ]
+    },
+    "shap_alignment_gain": {
+      "sources": 5,
+      "mean": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "paired_ig_minus_shap": {
+      "sources": 5,
+      "mean": 0.006471276489593114,
+      "interval": [
+        -0.0028924616256180034,
+        0.014296921532657204
+      ]
+    }
+  },
+  "paws_order": {
+    "flip_rate": {
+      "sources": 3,
+      "mean": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "score_change": {
+      "sources": 3,
+      "mean": 0.041624099016189575,
+      "interval": [
+        0.005837202072143555,
+        0.0779300332069397
+      ]
+    },
+    "ig_overlap": {
+      "sources": 3,
+      "mean": 0.9417708845615259,
+      "interval": [
+        0.9086251738770379,
+        0.9674146478855162
+      ]
+    },
+    "ig_alignment_gain": {
+      "sources": 3,
+      "mean": 0.3194078088977618,
+      "interval": [
+        0.1682176642756288,
+        0.5051500351947397
+      ]
+    },
+    "shap_overlap": {
+      "sources": 3,
+      "mean": 0.9328807677140478,
+      "interval": [
+        0.9199001489196966,
+        0.949716620898664
+      ]
+    },
+    "shap_alignment_gain": {
+      "sources": 3,
+      "mean": 0.27364313417998404,
+      "interval": [
+        0.08667632624406041,
+        0.5304272282830077
+      ]
+    },
+    "paired_ig_minus_shap": {
+      "sources": 3,
+      "mean": 0.008890116847478277,
+      "interval": [
+        -0.020400359446744898,
+        0.04751449896581983
+      ]
+    }
+  },
+  "qqp_lexical": {
+    "flip_rate": {
+      "sources": 7,
+      "mean": 0.14285714285714285,
+      "interval": [
+        0.0,
+        0.42857142857142855
+      ]
+    },
+    "score_change": {
+      "sources": 7,
+      "mean": 0.045498380437493324,
+      "interval": [
+        0.009617963060736657,
+        0.0933933462947607
+      ]
+    },
+    "ig_overlap": {
+      "sources": 6,
+      "mean": 0.9444693353282063,
+      "interval": [
+        0.9202053968838924,
+        0.9673661280385839
+      ]
+    },
+    "ig_alignment_gain": {
+      "sources": 6,
+      "mean": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "shap_overlap": {
+      "sources": 6,
+      "mean": 0.9368946263845804,
+      "interval": [
+        0.8990453247889288,
+        0.9721321092087972
+      ]
+    },
+    "shap_alignment_gain": {
+      "sources": 6,
+      "mean": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "paired_ig_minus_shap": {
+      "sources": 6,
+      "mean": 0.007574708943625867,
+      "interval": [
+        -0.01140743964922808,
+        0.02908443877822268
+      ]
+    }
+  },
+  "qqp_order": {
+    "flip_rate": {
+      "sources": 1,
+      "mean": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "score_change": {
+      "sources": 1,
+      "mean": 0.006828427314758301,
+      "interval": [
+        0.006828427314758301,
+        0.006828427314758301
+      ]
+    },
+    "ig_overlap": {
+      "sources": 1,
+      "mean": 0.9709232501013147,
+      "interval": [
+        0.9709232501013147,
+        0.9709232501013147
+      ]
+    },
+    "ig_alignment_gain": {
+      "sources": 1,
+      "mean": 0.49862511080223326,
+      "interval": [
+        0.49862511080223326,
+        0.49862511080223326
+      ]
+    },
+    "shap_overlap": {
+      "sources": 1,
+      "mean": 0.9374449688205223,
+      "interval": [
+        0.9374449688205223,
+        0.9374449688205223
+      ]
+    },
+    "shap_alignment_gain": {
+      "sources": 1,
+      "mean": 0.6558236968402628,
+      "interval": [
+        0.6558236968402628,
+        0.6558236968402628
+      ]
+    },
+    "paired_ig_minus_shap": {
+      "sources": 1,
+      "mean": 0.033478281280792443,
+      "interval": [
+        0.033478281280792443,
+        0.033478281280792443
+      ]
+    }
+  }
+}

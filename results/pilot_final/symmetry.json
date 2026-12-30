@@ -1,0 +1,16 @@
+{
+  "qqp": {
+    "n": 500,
+    "flips": 42,
+    "ab_correct": 386,
+    "ba_correct": 386,
+    "mean_abs_change": 0.06403930547460913
+  },
+  "paws": {
+    "n": 500,
+    "flips": 33,
+    "ab_correct": 236,
+    "ba_correct": 235,
+    "mean_abs_change": 0.03007295360416174
+  }
+}

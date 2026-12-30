@@ -1,0 +1,105 @@
+{
+  "training": {
+    "run": "pilot",
+    "model": "tiny",
+    "seed": 42,
+    "limit": 16000,
+    "batch": 32,
+    "epochs": 2,
+    "lr": 0.0001,
+    "n_train": 16000
+  },
+  "settings": {
+    "run": "pilot",
+    "out": "pilot_final",
+    "edits": "edits.json",
+    "audit_n": 500,
+    "student_n": 3000,
+    "steps": 32,
+    "tol": 0.1
+  },
+  "feature_order": [
+    "word_overlap",
+    "bigram_overlap",
+    "length_gap",
+    "negation_gap",
+    "number_mismatch",
+    "shared_words",
+    "shorter_length",
+    "first_word_match"
+  ],
+  "audit": {
+    "qqp": {
+      "n": 500,
+      "bert_accuracy": 0.772,
+      "bert_yes_rate": 0.414,
+      "label_fidelity": 0.708,
+      "mae": 0.16162399642825437,
+      "constant_label_fidelity": 0.586,
+      "student_beats_majority": true,
+      "constant_score_mae": 0.2708195639513433
+    },
+    "paws": {
+      "n": 500,
+      "bert_accuracy": 0.472,
+      "bert_yes_rate": 0.706,
+      "label_fidelity": 0.616,
+      "mae": 0.15182571950851476,
+      "constant_label_fidelity": 0.706,
+      "student_beats_majority": false,
+      "constant_score_mae": 0.34318041265755894
+    }
+  },
+  "edits": {
+    "qqp": {
+      "n": 8,
+      "flips": 1,
+      "mean_score_change": 0.040664636297151446,
+      "local_pass": 2,
+      "tree_eligible": 2,
+      "ig": {
+        "n": 7,
+        "aligned": 0.948248466010079,
+        "position": 0.8770163073240457,
+        "top2": 0.8571428571428571,
+        "reference": 0.9588771403109939,
+        "alt": 0.9515080576684982,
+        "deletion_gain": 0.2464213959140969
+      },
+      "shap": {
+        "n": 7,
+        "aligned": 0.9369732467325721,
+        "position": 0.8432841471839632,
+        "top2": 0.9285714285714286,
+        "reference": 0.9610102996311367,
+        "alt": 0.9439134965523294,
+        "deletion_gain": 0.2464489305990615
+      }
+    },
+    "paws": {
+      "n": 8,
+      "flips": 0,
+      "mean_score_change": 0.02360798418521881,
+      "local_pass": 0,
+      "tree_eligible": 0,
+      "ig": {
+        "n": 8,
+        "aligned": 0.9697234326632695,
+        "position": 0.8499455043266089,
+        "top2": 0.9375,
+        "reference": 0.974553641550094,
+        "alt": 0.9630123522886794,
+        "deletion_gain": 0.1412461823861425
+      },
+      "shap": {
+        "n": 8,
+        "aligned": 0.9623450910394695,
+        "position": 0.8597289157219756,
+        "top2": 0.875,
+        "reference": 0.9703865445097968,
+        "alt": 0.9687311632917166,
+        "deletion_gain": 0.1974395881484573
+      }
+    }
+  }
+}
