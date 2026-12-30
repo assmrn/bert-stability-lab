@@ -1,0 +1,169 @@
+{
+  "bank_digest": "4db145fffc4e6d33f8c4fd57f5d1d71981183b1b634bcddc68cd815ff0f4df47",
+  "observed_digest": "e95d9c26639b9316ea0e1161fc8ebb73033572a75fcd92338b9f24002dea4f69",
+  "per_bucket": 5,
+  "sample_digest": "c0a03dfea37d6f6b09fb02da1cc0cb638ea4df38aef4e489de343ec250c72ce2",
+  "seed": 41,
+  "splits": {
+    "paws": {
+      "candidates_by_type": {
+        "both": 27,
+        "order": 27,
+        "wording": 151
+      },
+      "flow": {
+        "identical_to_partner": 2,
+        "no_template": 7715,
+        "pilot_row": 8,
+        "repeated_source": 124,
+        "retained": 151
+      },
+      "matched_sets": 27,
+      "retrieval": {
+        "eligible_by_screen": {
+          "all": {
+            "both_requirements": 319,
+            "changed_pair_label": 16,
+            "nonparaphrase": 16,
+            "passed": 335
+          },
+          "anchor_check": {
+            "both_requirements": 246,
+            "changed_pair_label": 3,
+            "nonparaphrase": 3,
+            "passed": 249
+          },
+          "fuzzy": {
+            "both_requirements": 313,
+            "changed_pair_label": 16,
+            "nonparaphrase": 16,
+            "passed": 329
+          },
+          "hard": {
+            "both_requirements": 315,
+            "changed_pair_label": 16,
+            "nonparaphrase": 16,
+            "passed": 331
+          }
+        },
+        "retained": {
+          "observed_move": 51,
+          "observed_span": 178
+        },
+        "unique_changed_rewrite_pairs_passing_both": 6
+      },
+      "rules_by_source": {
+        "began -> started": 4,
+        "built -> constructed": 10,
+        "founded -> established": 9,
+        "located -> situated": 33,
+        "moved -> relocated": 61,
+        "situated -> located": 7,
+        "year expansion + time position": 27
+      },
+      "sample_edits": 30,
+      "sample_sources": 20,
+      "surface_diagnostic_on_original_pairs": {
+        "fuzzy": {
+          "accepted_negatives": 2846,
+          "accepted_positives": 3046,
+          "negative_total": 4461,
+          "positive_total": 3539
+        },
+        "hard": {
+          "accepted_negatives": 3732,
+          "accepted_positives": 3295,
+          "negative_total": 4461,
+          "positive_total": 3539
+        },
+        "same_word_counts": {
+          "accepted_negatives": 529,
+          "accepted_positives": 243,
+          "negative_total": 4461,
+          "positive_total": 3539
+        }
+      },
+      "validation_rows": 8000
+    },
+    "qqp": {
+      "candidates_by_type": {
+        "both": 139,
+        "order": 387,
+        "voice": 5,
+        "wording": 2613
+      },
+      "flow": {
+        "identical_to_partner": 5,
+        "no_template": 37288,
+        "pilot_row": 8,
+        "repeated_source": 263,
+        "retained": 2866
+      },
+      "matched_sets": 139,
+      "retrieval": {
+        "eligible_by_screen": {
+          "all": {
+            "both_requirements": 20,
+            "passed": 20
+          },
+          "anchor_check": {
+            "both_requirements": 15,
+            "passed": 15
+          },
+          "fuzzy": {
+            "both_requirements": 4,
+            "passed": 4
+          },
+          "hard": {
+            "both_requirements": 9,
+            "passed": 9
+          }
+        },
+        "retained": {
+          "observed_span": 11
+        },
+        "unique_changed_rewrite_pairs_passing_both": 0
+      },
+      "rules_by_source": {
+        "Why -> For what reason": 2066,
+        "agent question": 5,
+        "began -> started": 1,
+        "buy -> purchase": 15,
+        "condition": 248,
+        "condition + Why -> For what reason": 10,
+        "condition + happen -> occur": 85,
+        "condition + happens -> occurs": 43,
+        "condition + way -> method": 1,
+        "founded -> established": 1,
+        "happen -> occur": 1,
+        "improve -> enhance": 2,
+        "purchase -> buy": 2,
+        "views -> opinions": 14,
+        "way -> method": 372
+      },
+      "sample_edits": 35,
+      "sample_sources": 25,
+      "surface_diagnostic_on_original_pairs": {
+        "fuzzy": {
+          "accepted_negatives": 1649,
+          "accepted_positives": 1082,
+          "negative_total": 25545,
+          "positive_total": 14885
+        },
+        "hard": {
+          "accepted_negatives": 1858,
+          "accepted_positives": 1522,
+          "negative_total": 25545,
+          "positive_total": 14885
+        },
+        "same_word_counts": {
+          "accepted_negatives": 35,
+          "accepted_positives": 107,
+          "negative_total": 25545,
+          "positive_total": 14885
+        }
+      },
+      "validation_rows": 40430
+    }
+  }
+}
