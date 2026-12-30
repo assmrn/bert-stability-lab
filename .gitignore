@@ -1,0 +1,22 @@
+# Reproducible downloads and training outputs
+/data/
+/runs/
+/results/*
+!/results/pilot_final/
+*.log
+*.partial
+
+# Human review forms may contain source text
+/*.csv
+/approved.json
+/approved.json.audit.json
+
+# Local environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
