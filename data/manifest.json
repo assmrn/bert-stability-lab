@@ -1,0 +1,97 @@
+{
+  "qqp_train.parquet": {
+    "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/qqp/train-00000-of-00001.parquet",
+    "bytes": 33558839,
+    "sha256": "4d6f02e643f7c36e9a4f7d4971a5ee9bd74063a319452fe6c87850c739774cd7",
+    "rows": 363846,
+    "columns": [
+      "question1",
+      "question2",
+      "label",
+      "idx"
+    ],
+    "labels": {
+      "0": 229468,
+      "1": 134378
+    }
+  },
+  "qqp_validation.parquet": {
+    "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/qqp/validation-00000-of-00001.parquet",
+    "bytes": 3729274,
+    "sha256": "efd86a539c412d74874ee451573d7bd142f56c47fe36de033b9f367d8bb0fa71",
+    "rows": 40430,
+    "columns": [
+      "question1",
+      "question2",
+      "label",
+      "idx"
+    ],
+    "labels": {
+      "0": 25545,
+      "1": 14885
+    }
+  },
+  "qqp_test.parquet": {
+    "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/qqp/test-00000-of-00001.parquet",
+    "bytes": 36694152,
+    "sha256": "95d5d1efcfa3ff7e090565e98085770b3497aad8dbcf12996412b23d2fb669e8",
+    "rows": 390965,
+    "columns": [
+      "question1",
+      "question2",
+      "label",
+      "idx"
+    ],
+    "labels": {
+      "-1": 390965
+    }
+  },
+  "paws_train.parquet": {
+    "url": "https://huggingface.co/datasets/google-research-datasets/paws/resolve/161ece9501cf0a11f3e48bd356eaa82de46d6a09/labeled_final/train-00000-of-00001.parquet",
+    "bytes": 8433884,
+    "sha256": "8dc9ad3e5f30ad9a86b290fe236d528ef23a5751fec9a35d99cbacf68ba277cf",
+    "rows": 49401,
+    "columns": [
+      "id",
+      "sentence1",
+      "sentence2",
+      "label"
+    ],
+    "labels": {
+      "0": 27572,
+      "1": 21829
+    }
+  },
+  "paws_validation.parquet": {
+    "url": "https://huggingface.co/datasets/google-research-datasets/paws/resolve/161ece9501cf0a11f3e48bd356eaa82de46d6a09/labeled_final/validation-00000-of-00001.parquet",
+    "bytes": 1230379,
+    "sha256": "7760d829453764ba342a6f562809a8ed21c2c3eec3fd9ffa544089f145d42f6d",
+    "rows": 8000,
+    "columns": [
+      "id",
+      "sentence1",
+      "sentence2",
+      "label"
+    ],
+    "labels": {
+      "0": 4461,
+      "1": 3539
+    }
+  },
+  "paws_test.parquet": {
+    "url": "https://huggingface.co/datasets/google-research-datasets/paws/resolve/161ece9501cf0a11f3e48bd356eaa82de46d6a09/labeled_final/test-00000-of-00001.parquet",
+    "bytes": 1235128,
+    "sha256": "ae342ff12bb84b84b95f468abf5db6cb7c7bd578271299fe9c99be75b8132f4d",
+    "rows": 8000,
+    "columns": [
+      "id",
+      "sentence1",
+      "sentence2",
+      "label"
+    ],
+    "labels": {
+      "0": 4464,
+      "1": 3536
+    }
+  }
+}
